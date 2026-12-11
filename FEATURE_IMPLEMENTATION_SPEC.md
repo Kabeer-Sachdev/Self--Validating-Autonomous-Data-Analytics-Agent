@@ -1,9 +1,6 @@
 # Technical Implementation Specification: Self-Validating Autonomous Data Analytics Agent
 
 **Project:** A Self-Validating Autonomous Data Analytics Agent for Diagnostic and Evidence-Based Decision Support  
-**Project Code:** Major Project - 15B19CI791 (B.Tech 7th Semester, JIIT Sector 128)  
-**Authors:** Parth Tiwari (9923103258), Atul Sharma (9923103263)  
-**Supervisor:** Mr. Noor Mohammad (Assistant Professor, CSE)  
 
 ---
 

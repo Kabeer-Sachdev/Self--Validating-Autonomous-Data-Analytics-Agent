@@ -139,11 +139,7 @@ Major/
 ├── .gitignore                          # Standard Python / OS ignore rules
 ├── FEATURE_IMPLEMENTATION_SPEC.md      # Detailed 15-feature architectural spec
 ├── LOCAL_MODEL_SETUP.md                # Guide for running local models via Ollama
-├── Major Synopsis DRAFT - Google Docs.pdf  # Project academic synopsis
-├── Major_MidTermReport.pdf             # Mid-term project report
 ├── README.md                           # Master project documentation
-├── Self_Validating_Analytics_Agent.pptx# Project presentation slide deck
-├── Self_Validating_Analytics_Agent_pdf.pdf # Exported presentation slides
 ├── pytest.ini                          # Pytest configuration and test filters
 ├── requirements.txt                    # Project dependencies
 ├── data/
@@ -364,25 +360,13 @@ The proposed architecture addresses critical weaknesses identified in classical 
 
 ---
 
-## 📚 Academic Documentation & Reports
+## 📚 Documentation
 
-The project repository includes complete academic deliverables:
 - **[FEATURE_IMPLEMENTATION_SPEC.md](FEATURE_IMPLEMENTATION_SPEC.md)**: Exhaustive technical specification across all 15 core architectural features.
 - **[LOCAL_MODEL_SETUP.md](LOCAL_MODEL_SETUP.md)**: Hardware requirements, quantization settings, and setup guide for running local LLMs via Ollama.
-- **`Major Synopsis DRAFT - Google Docs.pdf`**: Approved academic project synopsis.
-- **`Major_MidTermReport.pdf`**: Detailed mid-term technical report with theoretical formulations.
-- **`Self_Validating_Analytics_Agent.pptx`** & **`Self_Validating_Analytics_Agent_pdf.pdf`**: Presentation slides with architectural diagrams and ablation findings.
-
----
-
-## 👥 Authors & Academic Credits
-
-- **Atul Sharma** (Enrolment No: **9923103263**) — Department of Computer Science & Engineering, JIIT-128
-- **Parth Tiwari** (Enrolment No: **9923103258**) — Department of Computer Science & Engineering, JIIT-128
-- **Supervisor:** **Mr. Noor Mohammad** (Assistant Professor, Department of Computer Science & Engineering, JIIT Sector 128, Noida)
 
 ---
 
 ## 📄 License
 
-This project is developed as an academic Major Project at Jaypee Institute of Information Technology and is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
